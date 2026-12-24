@@ -56,7 +56,7 @@ My engineering interests include:
 
 - **Software Engineering:** Object-oriented programming, data structures, database design, and maintainable application architecture.
 - **AI / ML Engineering:** LLM integration, conversational AI, speech recognition, text-to-speech, and real-time AI-powered applications.
-- **Full-Stack Development:** React.js, Next.js, Node.js, Spring Boot, REST APIs, MySQL, and MongoDB.
+- **Full-Stack Development:** React.js, Node.js, Spring Boot, REST APIs, MySQL, and MongoDB.
 - **Product Engineering:** Building intuitive interfaces, connecting independent services, and translating ideas into functional applications.
 
 ### Open To
@@ -84,7 +84,7 @@ Technologies and tools I use across software development, application engineerin
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark" alt="HTML CSS React Next.js Tailwind Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark" alt="HTML CSS React Next.js Tailwind Bootstrap" />
 </p>
 
 ### Backend & Databases
