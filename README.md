@@ -1,79 +1,82 @@
-<!-- ==================== HEADER ==================== -->
+<!-- ==================== 01. ANIMATED HEADER ==================== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17112D,45:35256B,100:6D5DFB&height=190&section=header&text=Kishankumar%20Gojiya&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Developer%20%7C%20AI%20%26%20Full-Stack%20Engineering&descAlignY=58&descSize=16&animation=fadeIn" alt="Kishankumar Gojiya " />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1B274A,55:1B274A,100:F38C2B&height=190&section=header&text=Kishankumar%20Gojiya&fontSize=42&fontColor=E7D7BA&fontAlignY=35&desc=Software%20Developer%20%7C%20Java%20%7C%20Full-Stack%20%7C%20AI&descAlignY=58&descSize=16&animation=fadeIn" alt="Kishankumar Gojiya Header" />
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Software+Engineering+Enthusiast;Full-Stack+Developer;AI+Application+Developer;Building+Intelligent+Digital+Experiences;Java+%7C+React.js+%7C+Node.js" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=Curious+Mind.+Eager+to+Build.;Turning+Ideas+Into+Working+Software;Passionate+About+Software+Engineering;Building+With+Java+%26+Spring+Boot;Exploring+AI-Powered+Solutions;Always+Learning.+Always+Building." alt="Typing SVG" />
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.E.-Information%20Technology-6D5DFB?style=for-the-badge&logo=bookstack&logoColor=white" alt="B.E. Information Technology" />
-  <img src="https://img.shields.io/badge/GEC-Gandhinagar-312E81?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Government Engineering College Gandhinagar" />
-  <img src="https://img.shields.io/badge/Graduation-2027-4338CA?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="Graduation 2027" />
-  <img src="https://img.shields.io/badge/CGPA-7.0%2F10-4F46E5?style=for-the-badge&logo=academia&logoColor=white" alt="CGPA 7.0" />
+  <img src="https://img.shields.io/badge/B.E.-Information%20Technology-1B274A?style=for-the-badge&logo=bookstack&logoColor=E7D7BA" alt="Information Technology" />
+  <img src="https://img.shields.io/badge/GEC-Gandhinagar-F38C2B?style=for-the-badge&logo=google-scholar&logoColor=1B274A" alt="GEC Gandhinagar" />
+  <img src="https://img.shields.io/badge/Graduation-2027-1B274A?style=for-the-badge&logo=graduation-cap&logoColor=E7D7BA" alt="Graduation 2027" />
+  <img src="https://img.shields.io/badge/CGPA-7.0%2F10-F38C2B?style=for-the-badge&logo=academia&logoColor=1B274A" alt="CGPA 7.0" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LOCATION-Gandhinagar%2C%20Gujarat%2C%20India-312E81?style=flat-square&logo=googlemaps&logoColor=A78BFA" alt="Location" />
+  <img src="https://img.shields.io/badge/LOCATION-Gandhinagar%2C%20Gujarat%2C%20India-1B274A?style=flat-square&logo=googlemaps&logoColor=F38C2B" alt="Location" />
 </p>
 
 <p align="center">
   <a href="#featured-projects">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20Projects-6D5DFB?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20Projects-F38C2B?style=for-the-badge&logo=github&logoColor=1B274A" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/kishan-gojiya-21n">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect-4338CA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-1B274A?style=for-the-badge&logo=linkedin&logoColor=E7D7BA" alt="LinkedIn" />
   </a>
   <a href="mailto:kishanahir0021@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Contact-6D5DFB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-Contact-F38C2B?style=for-the-badge&logo=gmail&logoColor=1B274A" alt="Email" />
   </a>
   <a href="https://github.com/KishanAhir021">
-    <img src="https://img.shields.io/badge/GITHUB-Follow-312E81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-Follow-1B274A?style=for-the-badge&logo=github&logoColor=E7D7BA" alt="GitHub" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KishanAhir021&label=PROFILE%20VIEWS&color=6D5DFB&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/KishanAhir021?label=FOLLOWERS&style=flat-square&color=6D5DFB&labelColor=16122A" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/KishanAhir021/Murf-AI-Agent-Challenge-main?label=FEATURED%20REPO%20STARS&style=flat-square&color=6D5DFB&labelColor=16122A" alt="Featured Repository Stars" />
+  <img src="https://komarev.com/ghpvc/?username=KishanAhir021&label=PROFILE%20VIEWS&color=F38C2B&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/KishanAhir021?label=FOLLOWERS&style=flat-square&color=1B274A&labelColor=F38C2B" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/KishanAhir021/Murf-AI-Agent-Challenge-main?label=FEATURED%20REPO%20STARS&style=flat-square&color=E7D7BA&labelColor=1B274A" alt="Featured Repository Stars" />
 </p>
 
 ---
 
-<!-- ==================== ABOUT ==================== -->
+<!-- ==================== 02. ABOUT ==================== -->
 
 ## About Me
 
-I'm an Information Technology engineering student at **Government Engineering College, Gandhinagar**, graduating in 2027, with a strong interest in software engineering, full-stack development, and AI-powered applications.
+I'm an Information Technology engineering student at **Government Engineering College, Gandhinagar**, graduating in 2027, with a strong interest in software engineering and backend development.
 
-My approach to development focuses on understanding the problem, designing maintainable solutions, and building applications that deliver practical value.
+My primary focus is **Java development, Spring Boot, REST API development, and full-stack application engineering**. I enjoy building practical applications, designing maintainable backend workflows, integrating databases, and solving problems through structured software solutions.
 
-I have hands-on experience developing responsive web applications using **React.js and Node.js**, integrating REST APIs, working with relational and NoSQL databases, and building real-time AI voice agents.
+Through hands-on projects, I've worked with Java 21, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL, React.js, and REST APIs. I've also developed real-time AI voice applications using speech recognition, large language models, and text-to-speech technologies.
 
 My engineering interests include:
 
-- **Software Engineering:** Object-oriented programming, data structures, database design, and maintainable application architecture.
-- **AI / ML Engineering:** LLM integration, conversational AI, speech recognition, text-to-speech, and real-time AI-powered applications.
-- **Full-Stack Development:** React.js, Node.js, Spring Boot, REST APIs, MySQL, and MongoDB.
-- **Product Engineering:** Building intuitive interfaces, connecting independent services, and translating ideas into functional applications.
+- **Software Engineering:** Object-oriented programming, data structures, backend development, and maintainable application architecture.
+- **Java Backend Development:** Java 21, Spring Boot, Spring Data JPA, Hibernate, Maven, and REST APIs.
+- **Full-Stack Development:** React.js, JavaScript, Node.js, PostgreSQL, MySQL, and MongoDB.
+- **AI Engineering:** LLM integration, conversational AI, speech recognition, text-to-speech, and real-time AI applications.
+- **Database Engineering:** Relational database design, data persistence, database locking, and application-level data management.
+- **Product Engineering:** Building functional applications with attention to usability, reliability, and practical problem-solving.
 
 ### Open To
 
 - Software Development Internships.
+- Java Developer and Backend Developer opportunities.
 - Entry-Level Software Engineer opportunities for 2027 graduates.
-- Full-Stack and Java Backend Development roles.
-- AI-powered application development and collaborative engineering projects.
-- Open-source contributions and developer collaboration.
+- Spring Boot and Full-Stack Development roles.
+- AI-powered application development.
+- Open-source contributions and collaborative engineering projects.
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+<!-- ==================== 03. TECH STACK ==================== -->
 
 ## Tech Stack
 
-Technologies and tools I use across software development, application engineering, and AI-powered projects.
+Technologies and tools I use across software development, backend engineering, full-stack application development, and AI-powered projects.
 
 ### Languages
 
@@ -84,64 +87,124 @@ Technologies and tools I use across software development, application engineerin
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark" alt="HTML CSS React Next.js Tailwind Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&theme=dark" alt="HTML CSS React Tailwind Bootstrap Vite" />
 </p>
 
-### Backend & Databases
+### Backend Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,spring,mysql,mongodb&theme=dark" alt="Node.js Spring MySQL MongoDB" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,maven&theme=dark" alt="Spring Boot Node.js Maven" />
 </p>
 
-### Cloud, DevOps & Tooling
+### Databases & ORM
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,hibernate&theme=dark" alt="PostgreSQL MySQL MongoDB Hibernate" />
 </p>
 
+### AI & Real-Time Communication
+
 <p>
-  <img src="https://img.shields.io/badge/REST%20API-Integration-6D5DFB?style=flat-square&logo=fastapi&logoColor=white" alt="REST API Integration" />
-  <img src="https://img.shields.io/badge/LiveKit-Real--Time%20Communication-4338CA?style=flat-square&logoColor=white" alt="LiveKit" />
-  <img src="https://img.shields.io/badge/Database-Design-312E81?style=flat-square&logo=databricks&logoColor=white" alt="Database Design" />
+  <img src="https://img.shields.io/badge/Gemini-1B274A?style=flat-square&logo=googlegemini&logoColor=F38C2B" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Murf%20Falcon-F38C2B?style=flat-square&logoColor=1B274A" alt="Murf Falcon" />
+  <img src="https://img.shields.io/badge/Deepgram-1B274A?style=flat-square&logoColor=E7D7BA" alt="Deepgram" />
+  <img src="https://img.shields.io/badge/LiveKit-F38C2B?style=flat-square&logoColor=1B274A" alt="LiveKit" />
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" alt="Git GitHub VS Code IntelliJ IDEA" />
 </p>
 
 ### Core Computer Science
 
 <p>
-  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-6D5DFB?style=flat-square" alt="OOP" />
-  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-6D5DFB?style=flat-square" alt="DSA" />
-  <img src="https://img.shields.io/badge/DBMS-Database%20Management-4338CA?style=flat-square" alt="DBMS" />
-  <img src="https://img.shields.io/badge/OS-Operating%20Systems-4338CA?style=flat-square" alt="Operating Systems" />
-  <img src="https://img.shields.io/badge/OOAD-Object%20Oriented%20Analysis%20%26%20Design-312E81?style=flat-square" alt="OOAD" />
+  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-1B274A?style=flat-square&labelColor=F38C2B" alt="OOP" />
+  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-1B274A?style=flat-square&labelColor=F38C2B" alt="DSA" />
+  <img src="https://img.shields.io/badge/DBMS-Database%20Management-1B274A?style=flat-square&labelColor=E7D7BA" alt="DBMS" />
+  <img src="https://img.shields.io/badge/OS-Operating%20Systems-1B274A?style=flat-square&labelColor=E7D7BA" alt="Operating Systems" />
 </p>
 
 ---
 
-<!-- ==================== AI / ML EXPERTISE ==================== -->
+<!-- ==================== 04. AI / ML EXPERTISE ==================== -->
 
 ## AI / ML Expertise
 
-My AI/ML experience is primarily focused on integrating existing AI models and speech technologies into practical, real-time applications.
+My AI experience focuses on integrating existing AI models and speech technologies into practical, real-time applications, alongside learning Generative AI concepts.
 
 | Domain | Proficiency | Details |
 |:---|:---:|:---|
+| Generative AI | Certified | Oracle OCI 2025 Certified Generative AI Professional. |
 | Large Language Models | Applied | Integrated Gemini 2.5 Flash into conversational AI workflows. |
-| Conversational AI | Applied | Developed persona-based conversations, tool calling, and AI-powered voice interactions. |
-| Speech-to-Text (STT) | Applied | Integrated Deepgram for real-time speech recognition. |
+| Conversational AI | Applied | Developed persona-based conversations and tool-calling workflows. |
+| Speech-to-Text (STT) | Applied | Integrated Deepgram for speech recognition. |
 | Text-to-Speech (TTS) | Applied | Integrated Murf Falcon TTS for AI-generated voice responses. |
-| Real-Time AI Systems | Project Experience | Developed voice pipelines using LiveKit, Node.js, and React. |
-| AI API Integration | Applied | Connected AI services through REST APIs and frontend/backend application components. |
+| Real-Time AI Systems | Project Experience | Built voice pipelines using LiveKit, React, and Node.js. |
+| AI API Integration | Applied | Connected AI services through REST APIs and application components. |
+| AI-Powered Applications | Exploring | Interested in applying AI capabilities to practical software products. |
 
 ---
 
-<!-- ==================== FEATURED PROJECTS ==================== -->
+<!-- ==================== 05. FEATURED PROJECTS ==================== -->
 
 ## Featured Projects
 
-Projects demonstrating practical software development, API integration, full-stack engineering, and AI application development.
+Projects demonstrating practical backend development, full-stack engineering, REST API integration, database management, and AI application development.
 
 <details>
-<summary><strong>01. Voice AI Agent Challenge — Real-Time Conversational AI System</strong></summary>
+<summary><strong>01. Event Ticket Platform — Full-Stack Event Management & Ticketing System</strong></summary>
+
+<br>
+
+**Project Overview**
+
+Developed a full-stack ticketing platform using Java 21, Spring Boot, React (Vite), and PostgreSQL.
+
+The application supports event management, ticket purchasing, and QR-code-based entry validation. It includes a structured backend architecture, database locking to prevent ticket overselling, and QR-code generation and scanning functionality.
+
+**Project Architecture & Technical Details**
+
+| Category | Details |
+|:---|:---|
+| **Stack** | Java 21, Spring Boot, Spring Data JPA, Hibernate, Maven, React (Vite), PostgreSQL, ZXing |
+| **Scale** | Full-stack event management and ticketing application with frontend and backend services. |
+| **Performance** | Implemented database locking to prevent ticket overselling during ticket purchase operations. |
+| **Security** | QR-code-based ticket generation and entry validation. No independent security audit is claimed. |
+| **Impact** | Integrated event management, ticket purchasing, and QR-code-based entry validation into one platform. |
+| **Repository** | [Browse GitHub Repositories](https://github.com/KishanAhir021?tab=repositories) |
+
+**Engineering Contributions**
+
+- Built a full-stack ticketing platform supporting event management and ticket purchases.
+- Developed backend REST APIs using Java 21 and Spring Boot.
+- Implemented Maven-based project management and a layered backend architecture.
+- Integrated Spring Data JPA and Hibernate for database persistence.
+- Used PostgreSQL for relational data management.
+- Implemented global exception handling for structured backend error management.
+- Prevented ticket overselling through database locking.
+- Generated individual ticket QR codes using ZXing.
+- Developed a React (Vite) frontend integrated with backend REST APIs.
+- Implemented QR-code scanning functionality for ticket entry validation.
+
+**Technologies**
+
+<p>
+  <img src="https://img.shields.io/badge/Java-21-1B274A?style=flat-square&logo=openjdk&logoColor=F38C2B" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-F38C2B?style=flat-square&logo=springboot&logoColor=1B274A" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring%20Data%20JPA-1B274A?style=flat-square&logo=spring&logoColor=E7D7BA" alt="Spring Data JPA" />
+  <img src="https://img.shields.io/badge/Hibernate-E7D7BA?style=flat-square&logo=hibernate&logoColor=1B274A" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/Maven-F38C2B?style=flat-square&logo=apachemaven&logoColor=1B274A" alt="Maven" />
+  <img src="https://img.shields.io/badge/React-1B274A?style=flat-square&logo=react&logoColor=E7D7BA" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-F38C2B?style=flat-square&logo=postgresql&logoColor=1B274A" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/ZXing-1B274A?style=flat-square&logoColor=E7D7BA" alt="ZXing" />
+</p>
+
+</details>
+
+<details>
+<summary><strong>02. Murf Falcon Voice AI Agent — Real-Time Conversational AI System</strong></summary>
 
 <br>
 
@@ -149,53 +212,53 @@ Projects demonstrating practical software development, API integration, full-sta
 
 Developed real-time AI voice agents by combining speech recognition, large language models, and text-to-speech technologies into an integrated conversational system.
 
-The application connects multiple AI services to support natural voice interactions, persona-based conversations, tool calling, and low-latency audio streaming.
+The application uses **Murf Falcon TTS, LiveKit, Deepgram STT, and Gemini 2.5 Flash** to support voice-based interactions, persona-based conversations, tool calling, and real-time audio streaming.
 
 **Project Architecture & Technical Details**
 
 | Category | Details |
 |:---|:---|
-| **Stack** | React.js, Node.js, TypeScript, Murf Falcon TTS, LiveKit, Deepgram STT, Gemini 2.5 Flash |
-| **Scale** | Monorepo architecture with separate frontend and backend services. |
-| **Performance** | Low-latency audio streaming was a design objective; no formal performance benchmark is published. |
-| **Security** | REST API integrations; no separate security audit is documented. |
-| **Impact** | Developed an end-to-end conversational voice agent with persona-based interactions and tool calling. |
+| **Stack** | Murf Falcon TTS, LiveKit, Deepgram STT, Gemini 2.5 Flash, React, Node.js |
+| **Scale** | Monorepo architecture with separately organized frontend and backend services. |
+| **Performance** | Implemented real-time audio streaming with low-latency interaction as a design objective. No formal benchmark is published. |
+| **Security** | REST API integrations; no independent security audit is claimed. |
+| **Impact** | Built an end-to-end conversational voice agent integrating speech recognition, LLM processing, and voice generation. |
 | **Repository** | [Murf AI Agent Challenge](https://github.com/KishanAhir021/Murf-AI-Agent-Challenge-main) |
 
 **Engineering Contributions**
 
-- Designed real-time AI voice agent workflows integrating speech-to-text, LLM processing, and text-to-speech.
-- Integrated Murf Falcon TTS, Deepgram STT, and Gemini 2.5 Flash into the conversational pipeline.
-- Implemented real-time audio communication using LiveKit.
-- Developed frontend and backend components using React and Node.js.
-- Integrated REST APIs and implemented tool-calling capabilities.
-- Structured the application as a monorepo with independently organized frontend and backend services.
-- Applied object-oriented analysis and design principles to organize application components.
+- Built real-time AI voice agents using Murf Falcon TTS, LiveKit, Deepgram STT, and Gemini 2.5 Flash.
+- Developed end-to-end voice pipelines across frontend and backend components using React and Node.js.
+- Implemented persona-based conversations for interactive AI voice experiences.
+- Integrated tool-calling capabilities into conversational workflows.
+- Connected multiple AI services through REST API integrations.
+- Implemented real-time audio streaming using LiveKit.
+- Structured the application as a monorepo with separate frontend and backend services.
+- Applied object-oriented analysis and design principles to organize the application components.
 
 **Technologies**
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/LiveKit-4338CA?style=flat-square" alt="LiveKit" />
-  <img src="https://img.shields.io/badge/Deepgram-6D5DFB?style=flat-square" alt="Deepgram" />
-  <img src="https://img.shields.io/badge/Murf%20AI-312E81?style=flat-square" alt="Murf AI" />
+  <img src="https://img.shields.io/badge/Murf%20Falcon-F38C2B?style=flat-square&logoColor=1B274A" alt="Murf Falcon TTS" />
+  <img src="https://img.shields.io/badge/LiveKit-1B274A?style=flat-square&logoColor=E7D7BA" alt="LiveKit" />
+  <img src="https://img.shields.io/badge/Deepgram-F38C2B?style=flat-square&logoColor=1B274A" alt="Deepgram" />
+  <img src="https://img.shields.io/badge/Gemini%202.5%20Flash-1B274A?style=flat-square&logo=googlegemini&logoColor=F38C2B" alt="Gemini 2.5 Flash" />
+  <img src="https://img.shields.io/badge/React-1B274A?style=flat-square&logo=react&logoColor=E7D7BA" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-F38C2B?style=flat-square&logo=nodedotjs&logoColor=1B274A" alt="Node.js" />
 </p>
 
 </details>
 
 <details>
-<summary><strong>02. GlobeNews — Multilingual News Aggregator</strong></summary>
+<summary><strong>03. GlobeNews — Multilingual News Aggregator</strong></summary>
 
 <br>
 
 **Project Overview**
 
-Developed a multilingual news aggregation platform using React.js that provides access to news content in English, Hindi, and Gujarati.
+Developed a multilingual news aggregation platform using React.js that provides news content in English, Hindi, and Gujarati.
 
-The application integrates the GNews API to retrieve and display news headlines, images, descriptions, publishing sources, and dates through an organized category-based interface.
+The application integrates the GNews REST API to retrieve and display news headlines, images, descriptions, sources, and publication dates through an organized category-based interface.
 
 **Project Architecture & Technical Details**
 
@@ -203,81 +266,94 @@ The application integrates the GNews API to retrieve and display news headlines,
 |:---|:---|
 | **Stack** | React.js, GNews API, React Router, Bootstrap |
 | **Scale** | 3 supported languages with 9 news categories per language. |
-| **Performance** | External API-based headline retrieval; no formal performance benchmark is published. |
-| **Security** | External API integration; no separate security audit is documented. |
+| **Performance** | External API-based news retrieval; no formal performance benchmark is published. |
+| **Security** | REST API integration; no independent security audit is claimed. |
 | **Impact** | Provides a unified multilingual interface for browsing categorized news content. |
-| **Repository** | [Browse GitHub Repositories](https://github.com/KishanAhir021?tab=repositories) — dedicated project URL not included in the available project record. |
+| **Repository** | [Browse GitHub Repositories](https://github.com/KishanAhir021?tab=repositories) |
 
 **Engineering Contributions**
 
-- Developed a multilingual news aggregation website using React.js.
+- Developed a multilingual news aggregation web application using React.js.
 - Implemented support for English, Hindi, and Gujarati.
+- Integrated the GNews REST API to retrieve headlines, images, descriptions, sources, and publication dates.
 - Organized news content into nine categories for each supported language.
-- Integrated the GNews API to retrieve headlines, images, descriptions, sources, and publication dates.
 - Implemented React Router for language-based and category-based navigation.
-- Built a responsive interface using Bootstrap.
-- Structured the application around reusable React components and API-driven content.
+- Developed a responsive user interface using Bootstrap.
+- Structured the application around API-driven content and reusable React components.
 
 **Technologies**
 
 <p>
-  <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=323330" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/GNews%20API-6D5DFB?style=flat-square" alt="GNews API" />
-  <img src="https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/React.js-1B274A?style=flat-square&logo=react&logoColor=E7D7BA" alt="React.js" />
+  <img src="https://img.shields.io/badge/JavaScript-F38C2B?style=flat-square&logo=javascript&logoColor=1B274A" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GNews%20API-1B274A?style=flat-square&logoColor=E7D7BA" alt="GNews API" />
+  <img src="https://img.shields.io/badge/React%20Router-F38C2B?style=flat-square&logo=reactrouter&logoColor=1B274A" alt="React Router" />
+  <img src="https://img.shields.io/badge/Bootstrap-1B274A?style=flat-square&logo=bootstrap&logoColor=E7D7BA" alt="Bootstrap" />
 </p>
 
 </details>
 
 ---
 
-<!-- ==================== EXPERIENCE ==================== -->
+<!-- ==================== 06. EXPERIENCE ==================== -->
 
 ## Experience
 
-### Full-Stack & AI Application Development
+### Project-Based Software Development Experience
 
-**Project-Based Engineering Experience**
+**Full-Stack Development, Backend Engineering & AI Application Development**
 
-`November 2025 – July 2026`
+`November 2025 – October 2026`
 
-Hands-on project experience involving frontend development, backend integration, REST APIs, multilingual application development, and real-time AI voice systems.
+Hands-on development experience through independent software projects involving frontend development, Java backend engineering, REST API integration, database management, and AI-powered applications.
 
 **Engagement 01 — AI Voice Agent Developer**
 
 *Murf.ai Voice Agent Challenge | November 2025 – December 2025*
 
-- Developed end-to-end AI voice agent workflows using React and Node.js.
-- Integrated speech recognition, language model processing, and voice generation services.
-- Worked with Gemini 2.5 Flash, Deepgram, Murf Falcon TTS, and LiveKit.
-- Implemented persona-based interactions, tool calling, and real-time audio streaming.
+- Developed real-time AI voice agent workflows using React and Node.js.
+- Integrated Gemini 2.5 Flash, Deepgram STT, Murf Falcon TTS, and LiveKit.
+- Implemented persona-based conversations and tool-calling capabilities.
+- Developed end-to-end voice pipelines with real-time audio streaming.
 - Organized the project into separate frontend and backend services.
 
-**Engagement 02 — Full-Stack Developer**
+**Engagement 02 — Frontend Developer**
 
 *GlobeNews | 4 July 2026 – 16 July 2026*
 
-- Developed a responsive multilingual news aggregation platform.
-- Integrated external REST API services for dynamic news retrieval.
-- Implemented category-based and language-based navigation.
-- Built reusable React components and a responsive Bootstrap interface.
-- Delivered English, Hindi, and Gujarati content support.
+- Developed a multilingual news aggregation application using React.js.
+- Integrated GNews REST APIs for dynamic content retrieval.
+- Implemented language-based and category-based navigation.
+- Developed a responsive interface using Bootstrap.
+- Organized news content into nine categories across three languages.
+
+**Engagement 03 — Java Backend & Full-Stack Developer**
+
+*Event Ticket Platform | September 2026 – October 2026*
+
+- Developed backend REST APIs using Java 21 and Spring Boot.
+- Implemented layered architecture and global exception handling.
+- Integrated Spring Data JPA, Hibernate, and PostgreSQL.
+- Implemented database locking to prevent ticket overselling.
+- Developed QR-code generation and scanning functionality using ZXing.
+- Integrated the React (Vite) frontend with backend services.
 
 **Skills & Engineering Areas**
 
 <p>
-  <img src="https://img.shields.io/badge/Frontend-React.js-6D5DFB?style=flat-square" alt="Frontend" />
-  <img src="https://img.shields.io/badge/Backend-Node.js-4338CA?style=flat-square" alt="Backend" />
-  <img src="https://img.shields.io/badge/Programming-JavaScript-312E81?style=flat-square" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/AI-LLM%20Integration-6D5DFB?style=flat-square" alt="AI Integration" />
-  <img src="https://img.shields.io/badge/API-REST%20Integration-4338CA?style=flat-square" alt="REST API" />
-  <img src="https://img.shields.io/badge/Database-MySQL%20%7C%20MongoDB-312E81?style=flat-square" alt="Databases" />
+  <img src="https://img.shields.io/badge/Java-F38C2B?style=flat-square&logo=openjdk&logoColor=1B274A" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-1B274A?style=flat-square&logo=springboot&logoColor=E7D7BA" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Hibernate-F38C2B?style=flat-square&logo=hibernate&logoColor=1B274A" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1B274A?style=flat-square&logo=postgresql&logoColor=E7D7BA" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/React.js-F38C2B?style=flat-square&logo=react&logoColor=1B274A" alt="React.js" />
+  <img src="https://img.shields.io/badge/Node.js-1B274A?style=flat-square&logo=nodedotjs&logoColor=E7D7BA" alt="Node.js" />
+  <img src="https://img.shields.io/badge/AI%20Integration-F38C2B?style=flat-square&logoColor=1B274A" alt="AI Integration" />
+  <img src="https://img.shields.io/badge/REST%20APIs-1B274A?style=flat-square&logoColor=E7D7BA" alt="REST APIs" />
 </p>
 
 ---
 
-<!-- ==================== ACHIEVEMENTS ==================== -->
+<!-- ==================== 07. ACHIEVEMENTS ==================== -->
 
 ## Achievements
 
@@ -285,76 +361,69 @@ Hands-on project experience involving frontend development, backend integration,
 
 | Recognition | Details |
 |:---:|:---|
-| **AI Engineering Project** | Developed real-time AI voice agents integrating Gemini 2.5 Flash, Deepgram, Murf Falcon TTS, and LiveKit. |
-| **Multilingual Product Development** | Built a news aggregation platform supporting three languages and nine categories per language. |
-| **Generative AI Certification** | Earned Oracle OCI 2025 Certified Generative AI Professional certification. |
-| **Full-Stack Development** | Implemented complete frontend and backend workflows across web and AI application projects. |
+| **Oracle Generative AI Certification** | Earned OCI 2025 Certified Generative AI Professional certification. |
+| **Full-Stack Project Development** | Developed an event ticketing platform using Java 21, Spring Boot, React, and PostgreSQL. |
+| **AI Application Development** | Built real-time AI voice agents integrating Gemini 2.5 Flash, Deepgram, Murf Falcon TTS, and LiveKit. |
+| **Database Engineering** | Implemented database locking to prevent ticket overselling in a ticketing application. |
+| **Multilingual Application Development** | Built a news aggregation platform supporting three languages and nine categories per language. |
+| **React Development Certification** | Completed Dynamic WebPage Designing Using React from Infolabz IT Services Pvt. Ltd. |
 
 </div>
 
 ---
 
-<!-- ==================== CERTIFICATIONS ==================== -->
+<!-- ==================== 08. CERTIFICATIONS ==================== -->
 
 ## Certifications & Professional Learning
-
 
 ### Oracle
 
 <p>
-  <img src="https://img.shields.io/badge/ORACLE-OCI%202025%20Certified%20Generative%20AI%20Professional-6D5DFB?style=flat-square&logo=oracle&logoColor=white" alt="Oracle OCI 2025 Certified Generative AI Professional" />
+  <img src="https://img.shields.io/badge/ORACLE-OCI%202025%20Certified%20Generative%20AI%20Professional-1B274A?style=flat-square&logo=oracle&logoColor=F38C2B" alt="Oracle OCI 2025 Certified Generative AI Professional" />
 </p>
 
-**Oracle OCI 2025 Certified Generative AI Professional**
+**OCI 2025 Certified Generative AI Professional — Oracle**
 
-### Additional Professional Certifications & Virtual Experience
+### Tata
 
 <p>
-  <img src="https://img.shields.io/badge/TATA-GenAI%20Powered%20Data%20Analytics%20Job%20Simulation-4338CA?style=flat-square" alt="Tata GenAI Powered Data Analytics Job Simulation" />
+  <img src="https://img.shields.io/badge/TATA-GenAI%20Powered%20Data%20Analytics%20Job%20Simulation-F38C2B?style=flat-square&logoColor=1B274A" alt="Tata GenAI Powered Data Analytics Job Simulation" />
 </p>
 
 **GenAI Powered Data Analytics Job Simulation — Tata**
 
-<p>
-  <img src="https://img.shields.io/badge/MURF.AI-Voice%20Agent%20Challenge-6D5DFB?style=flat-square" alt="Murf Voice Agent Challenge" />
-</p>
-
-**Voice Agent Challenge (MakeMurfMagic) — Murf.ai**
+### Infolabz IT Services
 
 <p>
-  <img src="https://img.shields.io/badge/INFOLABZ-Dynamic%20WebPage%20Designing%20Using%20React-4338CA?style=flat-square" alt="Infolabz React Certification" />
+  <img src="https://img.shields.io/badge/INFOLABZ-Dynamic%20WebPage%20Designing%20Using%20React-1B274A?style=flat-square&logoColor=E7D7BA" alt="Infolabz React Certification" />
 </p>
 
 **Dynamic WebPage Designing Using React — Infolabz IT Services Pvt. Ltd.**
 
 ---
 
-<!-- ==================== CODING PROFILES ==================== -->
+<!-- ==================== 09. CODING PROFILES ==================== -->
 <!-- 
 ## Coding Profiles
 
 <p align="center">
   <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LEETCODE-Visit%20Platform-16122A?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LEETCODE-Visit%20Platform-1B274A?style=for-the-badge&logo=leetcode&logoColor=F38C2B" alt="LeetCode" />
   </a>
   <a href="https://www.geeksforgeeks.org/">
-    <img src="https://img.shields.io/badge/GEEKSFORGEEKS-Visit%20Platform-16122A?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46" alt="GeeksforGeeks" />
+    <img src="https://img.shields.io/badge/GEEKSFORGEEKS-Visit%20Platform-1B274A?style=for-the-badge&logo=geeksforgeeks&logoColor=E7D7BA" alt="GeeksforGeeks" />
   </a>
   <a href="https://www.hackerrank.com/">
-    <img src="https://img.shields.io/badge/HACKERRANK-Visit%20Platform-16122A?style=for-the-badge&logo=hackerrank&logoColor=00EA64" alt="HackerRank" />
+    <img src="https://img.shields.io/badge/HACKERRANK-Visit%20Platform-1B274A?style=for-the-badge&logo=hackerrank&logoColor=F38C2B" alt="HackerRank" />
   </a>
   <a href="https://www.codechef.com/">
-    <img src="https://img.shields.io/badge/CODECHEF-Visit%20Platform-16122A?style=for-the-badge&logo=codechef&logoColor=5B4638" alt="CodeChef" />
+    <img src="https://img.shields.io/badge/CODECHEF-Visit%20Platform-1B274A?style=for-the-badge&logo=codechef&logoColor=E7D7BA" alt="CodeChef" />
   </a>
-</p>
-
-<p align="center">
-  <sub>Personal coding-platform profile URLs can be added when available.</sub>
 </p>
 
 --- -->
 
-<!-- ==================== GITHUB ANALYTICS ==================== -->
+<!-- ==================== 10. GITHUB ANALYTICS ==================== -->
 
 ## GitHub Analytics
 
@@ -369,18 +438,17 @@ Hands-on project experience involving frontend development, backend integration,
 
 ---
 
-<!-- ==================== GITHUB TROPHIES ==================== -->
+<!-- ==================== 11. GITHUB TROPHIES ==================== -->
 
 ## GitHub Trophies
 
 <p align="center">
-  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=KishanAhir021&theme=discord&no-frame=true&no-bg=true&column=6&margin-w=8&margin-h=8" alt="GitHub Profile Trophies" />
+  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=KishanAhir021&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=8&margin-h=8" alt="GitHub Profile Trophies" />
 </p>
 
 ---
 
-<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
-
+<!-- ==================== 12. CONTRIBUTION ACTIVITY ==================== -->
 ## Contribution Activity
 
 <p align="center">
@@ -389,7 +457,7 @@ Hands-on project experience involving frontend development, backend integration,
 
 ---
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+<!-- ==================== 13. CONTRIBUTION SNAKE ==================== -->
 
 ## Contribution Snake
 
@@ -403,33 +471,41 @@ Hands-on project experience involving frontend development, backend integration,
 
 ---
 
-<!-- ==================== CURRENT FOCUS ==================== -->
+<!-- ==================== 14. CURRENT FOCUS ==================== -->
 
 ## Current Focus
 
 ```yaml
 developer: Kishankumar Gojiya
+graduation: 2027
 
-learning:
-  - Advanced Java and Spring Boot
+learning & Improving:
+  - Advanced Java
+  - Spring Boot
+  - Spring Data JPA and Hibernate
+  - REST API Development
   - Data Structures and Algorithms
-  - Object-Oriented Design
-  - Database Management and Optimization
-  - Applied AI and LLM-powered applications
+  - Database Design and Management
+  - Backend Engineering Fundamentals
+  - Generative AI Applications
 
 building:
-  - Full-stack web applications
-  - React.js and Node.js projects
-  - Real-time AI voice applications
-  - API-driven digital products
+  - Java Spring Boot Applications
+  - Full-Stack Web Applications
+  - REST API-Driven Software
+  - Database-Integrated Applications
+  - Real-Time AI Voice Applications
 
 exploring:
-  - Backend engineering
-  - Scalable application architecture
-  - System design fundamentals
-  - AI application development
-  - Software engineering best practices
+  - Backend Architecture
+  - Database Concurrency and Transactions
+  - Scalable Application Development
+  - AI-Powered Software Solutions
+  - Software Design Principles
+  - Practical Generative AI Integration
 
 open_to:
   - Software Development Internships
   - 2027 Graduate Software Engineering Roles
+  - Java Developer Opportunities
+  - Spring Boot Backend Development
