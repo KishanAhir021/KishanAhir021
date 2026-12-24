@@ -105,10 +105,10 @@ Technologies and tools I use across software development, backend engineering, f
 ### AI & Real-Time Communication
 
 <p>
-  <img src="https://img.shields.io/badge/Gemini-1B274A?style=flat-square&logo=googlegemini&logoColor=F38C2B" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Murf%20Falcon-F38C2B?style=flat-square&logoColor=1B274A" alt="Murf Falcon" />
-  <img src="https://img.shields.io/badge/Deepgram-1B274A?style=flat-square&logoColor=E7D7BA" alt="Deepgram" />
-  <img src="https://img.shields.io/badge/LiveKit-F38C2B?style=flat-square&logoColor=1B274A" alt="LiveKit" />
+  <img src="https://img.shields.io/badge/Gemini-4B2EFF?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Murf%20Falcon-7C3AED?style=flat-square&logoColor=white" alt="Murf Falcon" />
+  <img src="https://img.shields.io/badge/Deepgram-A855F7?style=flat-square&logoColor=1B1738" alt="Deepgram" />
+  <img src="https://img.shields.io/badge/LiveKit-C084FC?style=flat-square&logoColor=1B1738" alt="LiveKit" />
 </p>
 
 ### Development Tools
@@ -120,10 +120,10 @@ Technologies and tools I use across software development, backend engineering, f
 ### Core Computer Science
 
 <p>
-  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-1B274A?style=flat-square&labelColor=F38C2B" alt="OOP" />
-  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-1B274A?style=flat-square&labelColor=F38C2B" alt="DSA" />
-  <img src="https://img.shields.io/badge/DBMS-Database%20Management-1B274A?style=flat-square&labelColor=E7D7BA" alt="DBMS" />
-  <img src="https://img.shields.io/badge/OS-Operating%20Systems-1B274A?style=flat-square&labelColor=E7D7BA" alt="Operating Systems" />
+  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-64748B?style=flat-square&labelColor=6D28D9&logoColor=white" alt="OOP" />
+  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-64748B?style=flat-square&labelColor=6D28D9&logoColor=white" alt="DSA" />
+  <img src="https://img.shields.io/badge/DBMS-Database%20Management-64748B?style=flat-square&labelColor=6D28D9&logoColor=white" alt="DBMS" />
+  <img src="https://img.shields.io/badge/OS-Operating%20Systems-64748B?style=flat-square&labelColor=6D28D9&logoColor=white" alt="Operating Systems" />
 </p>
 
 ---
@@ -341,16 +341,15 @@ Hands-on development experience through independent software projects involving 
 **Skills & Engineering Areas**
 
 <p>
-  <img src="https://img.shields.io/badge/Java-F38C2B?style=flat-square&logo=openjdk&logoColor=1B274A" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-1B274A?style=flat-square&logo=springboot&logoColor=E7D7BA" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Hibernate-F38C2B?style=flat-square&logo=hibernate&logoColor=1B274A" alt="Hibernate" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1B274A?style=flat-square&logo=postgresql&logoColor=E7D7BA" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/React.js-F38C2B?style=flat-square&logo=react&logoColor=1B274A" alt="React.js" />
-  <img src="https://img.shields.io/badge/Node.js-1B274A?style=flat-square&logo=nodedotjs&logoColor=E7D7BA" alt="Node.js" />
-  <img src="https://img.shields.io/badge/AI%20Integration-F38C2B?style=flat-square&logoColor=1B274A" alt="AI Integration" />
-  <img src="https://img.shields.io/badge/REST%20APIs-1B274A?style=flat-square&logoColor=E7D7BA" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Java-4B2EFF?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-7C3AED?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Hibernate-A855F7?style=flat-square&logo=hibernate&logoColor=1B1738" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/PostgreSQL-C084FC?style=flat-square&logo=postgresql&logoColor=1B1738" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/React.js-E9A5FF?style=flat-square&logo=react&logoColor=1B1738" alt="React.js" />
+  <img src="https://img.shields.io/badge/Node.js-FFD6E8?style=flat-square&logo=nodedotjs&logoColor=1B1738" alt="Node.js" />
+  <img src="https://img.shields.io/badge/AI%20Integration-E9A5FF?style=flat-square&logoColor=1B1738" alt="AI Integration" />
+  <img src="https://img.shields.io/badge/REST%20APIs-4B2EFF?style=flat-square&logoColor=white" alt="REST APIs" />
 </p>
-
 ---
 
 <!-- ==================== 07. ACHIEVEMENTS ==================== -->
